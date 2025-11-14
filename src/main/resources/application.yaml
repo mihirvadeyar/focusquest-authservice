@@ -1,0 +1,43 @@
+spring:
+  application:
+    name: authservice
+  datasource:
+    url: jdbc:h2:file:./data/focusquestdb
+    driverClassName: org.h2.Driver
+    username: mvadeyar
+    password: Football9#
+  jpa:
+    spring.jpa.database-platform: org.hibernate.dialect.H2Dialect
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+  security:
+    user:
+      name: mvadeyar
+      password: Football9#
+    permit-urls: /h2-console/**,/auth/**
+    oauth2:
+      client:
+        registration:
+          google:
+            client-id: 1018969821905-5k54vkl3vsn8acn2sdqrilvj9kpmvjf3.apps.googleusercontent.com
+            client-secret: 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
+            redirect-uri: "{baseUrl}/login/oauth2/code/google"
+            scope: email,profile
+        provider:
+          google:
+            issuer-uri: https://accounts.google.com
+server:
+  port: 8090
+baseUrl: http://localhost:8090
+jwt:
+  keys:
+    privateKey: src/main/resources/keys/private_key.pem
+    publicKey: src/main/resources/keys/public_key.pem
+  expiration: 3600000
+app:
+  frontend-url: http://localhost:3000

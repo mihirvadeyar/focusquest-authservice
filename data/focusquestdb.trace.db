@@ -1,0 +1,42 @@
+2025-11-11 02:34:32.980677-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "USERS" not found (this database is empty); SQL statement:
+SELECT * FROM Users [42104-232]
+2025-11-11 02:34:47.469293-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "USERS" not found (this database is empty); SQL statement:
+SELECT * FROM Users [42104-232]
+2025-11-11 02:35:04.116296-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "USERS" not found (this database is empty); SQL statement:
+SELECT * FROM Users [42104-232]
+2025-11-11 02:35:49.069311-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "USERS" not found (this database is empty); SQL statement:
+select * from users [42104-232]
+2025-11-11 02:45:17.500913-05:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "select u1_0.email,u1_0.name from [*]user u1_0 where u1_0.email=?"; expected "identifier"; SQL statement:
+select u1_0.email,u1_0.name from user u1_0 where u1_0.email=? [42001-232]
+2025-11-11 02:49:54.911145-05:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "select u1_0.email,u1_0.name from [*]user u1_0 where u1_0.email=?"; expected "identifier"; SQL statement:
+select u1_0.email,u1_0.name from user u1_0 where u1_0.email=? [42001-232]
+2025-11-11 02:51:41.574407-05:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "select u1_0.email,u1_0.name from [*]user u1_0 where u1_0.email=?"; expected "identifier"; SQL statement:
+select u1_0.email,u1_0.name from user u1_0 where u1_0.email=? [42001-232]
+2025-11-11 02:54:09.459691-05:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "select u1_0.email,u1_0.name from [*]user u1_0 where u1_0.email=?"; expected "identifier"; SQL statement:
+select u1_0.email,u1_0.name from user u1_0 where u1_0.email=? [42001-232]
+2025-11-11 02:57:33.090387-05:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "select u1_0.email,u1_0.name from [*]user u1_0 where u1_0.email=?"; expected "identifier"; SQL statement:
+select u1_0.email,u1_0.name from user u1_0 where u1_0.email=? [42001-232]
+2025-11-11 02:58:27.423090-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "select * from [*]user"; expected "identifier"; SQL statement:
+select * from user [42001-232]
+2025-11-11 02:58:45.005395-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "select * from [*]User"; expected "identifier"; SQL statement:
+select * from User [42001-232]
+2025-11-11 02:58:48.710868-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "USERS" not found (this database is empty); SQL statement:
+select * from Users [42104-232]
+2025-11-11 02:58:55.661506-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "select * from [*]User"; expected "identifier"; SQL statement:
+select * from User [42001-232]
+2025-11-11 03:07:11.437817-05:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "USERS" not found (this database is empty); SQL statement:
+select u1_0.email,u1_0.name from users u1_0 where u1_0.email=? [42104-232]
